@@ -14,6 +14,18 @@ const experiences = [
         ],
         tags: ["React", "Node.js", "Express", "TypeScript", "Docker & Podman", "PostgreSQL"]
     },
+    {
+        role: "Software Development Intern",
+        company: "Holisun",
+        period: "July 2026 – August 2026",
+        points: [
+            "Combined theory-focused sessions on MVC architecture, database design and migrations, UI/CSS, and AI-assisted development with the practical delivery of BFMS, a billing and financial management platform.",
+            "Collaborated in an eight-person team, using Jira and a Kanban workflow to organize modules, track implementation tasks, and prepare the final project demonstration.",
+            "Developed Laravel and Blade features for fiscal-data validation, multi-company authorization, payments, and PDF/Excel financial reports backed by a relational MySQL database.",
+            "Improved application usability through responsive Blade components, queued email notifications, repeatable seed data, automated tests, and clearer validation feedback.",
+        ],
+        tags: ["PHP", "Laravel", "Blade", "MySQL", "Jira", "Kanban"]
+    },
 ];
 
 export default function Experience() {

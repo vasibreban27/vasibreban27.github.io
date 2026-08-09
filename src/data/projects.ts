@@ -2,10 +2,17 @@ export type Project = {
     title: string;
     description: string;
     tags: string[];
-    github: string;
+    github?: string;
 };
 
 export const projects: Project[] = [
+    {
+        title: "BFMS",
+        description:
+            "Billing and financial management platform developed by an eight-person team during my Holisun internship. Built with PHP, Laravel, Blade, and MySQL, it supports multi-company invoicing, payments, role-based access, and PDF/Excel reporting; my work focused on fiscal-data validation, company-scoped security, reporting, and usability.",
+        tags: ["PHP", "Laravel", "Blade", "MySQL", "Tailwind CSS", "Jira & Kanban"],
+        github: "https://github.com/vasibreban27/BFMS",
+    },
     {
         title: "ResQ",
         description:
