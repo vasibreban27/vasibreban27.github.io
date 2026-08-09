@@ -25,7 +25,7 @@ export default function About() {
                     className="space-y-4 text-gray-400 text-lg leading-relaxed"
                 >
                     <p>
-                        I'm a forth-year Computer Science student at{" "}
+                        I'm a fourth-year Computer Science student at{" "}
                         <span className="text-white font-medium">
               Technical University of Cluj-Napoca
             </span>
@@ -40,12 +40,16 @@ export default function About() {
                         <span className="text-cyan-400">Spring Boot and Node.js</span>.
                     </p>
                     <p>
-                        Outside of web development, I've worked with{" "}
+                        Beyond web development, I've built projects in{" "}
+                        <span className="text-cyan-400">
+              artificial intelligence, machine learning, and computer vision
+            </span>
+                        , while also working with{" "}
                         <span className="text-white font-medium">
-              FPGA hardware programming
-            </span>{" "}
-                        and low-level systems, which gives me a broader perspective on how
-                        software and hardware interact.
+              FPGA hardware programming and low-level systems
+            </span>
+                        . These experiences give me a broader perspective across software,
+                        data-driven systems, and hardware.
                     </p>
                     <p>
                         I'm currently open to{" "}
@@ -65,9 +69,9 @@ export default function About() {
                     className="grid grid-cols-2 gap-4"
                 >
                     {[
-                        { value: "8+", label: "Projects built" },
-                        { value: "8+", label: "Technologies" },
-                        { value: "3rd", label: "Year @ UTCN" },
+                        { value: "9+", label: "Projects built" },
+                        { value: "12+", label: "Technologies" },
+                        { value: "4th", label: "Year @ UTCN" },
                         { value: "48h", label: "Hackathon experience" },
                     ].map((stat) => (
                         <div
