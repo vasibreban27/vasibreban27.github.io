@@ -25,7 +25,7 @@ export default function About() {
                     className="space-y-4 text-gray-400 text-lg leading-relaxed"
                 >
                     <p>
-                        I'm a third-year Computer Science student at{" "}
+                        I'm a forth-year Computer Science student at{" "}
                         <span className="text-white font-medium">
               Technical University of Cluj-Napoca
             </span>
