@@ -27,20 +27,19 @@ export default function Hero() {
                 {...fadeUp(0.3)}
                 className="text-4xl md:text-6xl font-bold text-gray-500 mb-6"
             >
-                I build things for the future.
+                Software Engineer & Computer Science Student.
             </motion.h2>
 
             <motion.p
                 {...fadeUp(0.4)}
-                className="text-gray-400 max-w-lg text-lg leading-relaxed mb-12"
+                className="text-gray-400 max-w-2xl text-lg leading-relaxed mb-12"
             >
-                Computer Science student at{" "}
-                <span className="text-white font-medium">UTCN Cluj-Napoca</span>,
-                passionate about technology, artificial intelligence, and full-stack development.
-                I enjoy building modern, scalable web applications with technologies like{" "}
-                <span className="text-cyan-400 font-medium">
-        React, JavaScript/TypeScript, & Spring Boot
-    </span>.
+                Junior Java Developer at{" "}
+                <span className="text-cyan-400 font-medium">NextTech</span>{" "}
+                and fourth-year Computer Science student at{" "}
+                <span className="text-white font-medium">UTCN Cluj-Napoca</span>.
+                Focused on backend engineering, distributed systems, and building
+                reliable, maintainable software.
             </motion.p>
 
             <motion.div {...fadeUp(0.5)} className="flex gap-4 flex-wrap">
