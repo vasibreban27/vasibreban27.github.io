@@ -2,11 +2,23 @@ import { motion } from "framer-motion";
 
 const experiences = [
     {
+        role: "Junior Java Developer",
+        company: "NextTech",
+        period: "November 2026 – Present",
+        points: [
+            "Develop backend functionality using Java and Spring Boot, translating business requirements into REST APIs and maintainable service-layer logic.",
+            "Implement data persistence, validation, and relational database changes using Spring Data JPA, PostgreSQL, and Flyway.",
+            "Write and maintain automated tests for business rules and API behavior, with a focus on reliability and regression prevention.",
+            "Collaborate through feature branches, pull requests, code reviews, and iterative development in a team environment.",
+        ],
+        tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Flyway", "Docker", "Git"]
+    },
+    {
         role: "Software Development Intern",
         company: "Holisun",
         period: "July 2026 – August 2026",
         points: [
-            "Combined theory-focused sessions on MVC architecture, database design and migrations, UI/CSS, and AI-assisted development with the practical delivery of BFMS, a billing and financial management platform.",
+            "Contributed to BFMS, a billing and financial management platform, applying MVC architecture, relational database design, and full-stack development practices.",
             "Collaborated in an eight-person team, using Jira and a Kanban workflow to organize modules, track implementation tasks, and prepare the final project demonstration.",
             "Developed Laravel and Blade features for fiscal-data validation, multi-company authorization, payments, and PDF/Excel financial reports backed by a relational MySQL database.",
             "Improved application usability through responsive Blade components, queued email notifications, repeatable seed data, automated tests, and clearer validation feedback.",
