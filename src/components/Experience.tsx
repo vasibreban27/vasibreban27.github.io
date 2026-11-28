@@ -14,6 +14,18 @@ const experiences = [
         tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Flyway", "Docker", "Git"]
     },
     {
+        role: "Java Development Intern",
+        company: "NextTech",
+        period: "September 2026 – October 2026",
+        points: [
+            "Developed two backend projects during the Java internship: Ticket Tracker and Timesheets Service.",
+            "Applied Java and Spring Boot to backend application development, focusing on structured business logic and REST API design.",
+            "Practiced relational data modeling, persistence, validation, and automated testing through hands-on project work.",
+            "Strengthened collaborative development skills through Git-based workflows, technical feedback, and iterative implementation.",
+        ],
+        tags: ["Java", "Spring Boot", "REST APIs", "SQL", "Automated Testing", "Git"]
+    },
+    {
         role: "Software Development Intern",
         company: "Holisun",
         period: "July 2026 – August 2026",
@@ -60,7 +72,7 @@ export default function Experience() {
             <div className="space-y-6">
                 {experiences.map((exp, i) => (
                     <motion.div
-                        key={i}
+                        key={`${exp.company}-${exp.role}`}
                         initial={{ opacity: 0, y: 30 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.6, delay: i * 0.1 }}
