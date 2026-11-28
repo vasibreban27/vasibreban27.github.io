@@ -62,9 +62,9 @@ export default function Contact() {
                     </h2>
 
                     <p className="text-gray-400 text-lg leading-relaxed">
-                        I'm currently open to new opportunities — whether it's an
-                        internship, a junior role, or just a chat about tech. Fill out the
-                        form below and I'll get back to you as soon as I can.
+                        I'm interested in connecting with fellow engineers and discussing
+                        software architecture, backend development, research, and potential
+                        collaborations. Feel free to reach out using the form below.
                     </p>
                 </div>
 
@@ -164,7 +164,7 @@ export default function Contact() {
                         { label: "GitHub", href: "https://github.com/vasibreban27" },
                         {
                             label: "LinkedIn",
-                            href: "https://www.linkedin.com/in/vasile-breban-205b262b6/",
+                            href: "https://www.linkedin.com/in/vasile-breban/",
                         },
                         {
                             label: "Email",
