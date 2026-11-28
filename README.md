@@ -2,7 +2,7 @@
 
 This repository contains the source code for my personal portfolio website.
 
-The website presents who I am, my background as a Computer Science student, selected projects, experience, and ways to get in touch with me.
+The website presents my professional experience, technical skills, selected engineering projects, research interests, and contact information.
 
 ## Live Website
 
@@ -10,9 +10,9 @@ The website presents who I am, my background as a Computer Science student, sele
 
 ## About
 
-I am a Computer Science student at the Technical University of Cluj-Napoca, passionate about technology, artificial intelligence, and full-stack development.
+I am a Junior Java Developer at NextTech and a fourth-year Computer Science student at the Technical University of Cluj-Napoca. My focus is backend engineering, software architecture, and distributed systems, alongside full-stack development.
 
-Through this portfolio, I aim to showcase my technical growth, practical projects, and interest in building clean, modern, and useful software applications.
+My portfolio highlights industry experience at NextTech and Holisun, a full-stack development bootcamp at Betfair Romania Development, and academic and personal projects. My current interests include Bayesian portfolio optimization and agentic AI.
 
 ## Sections
 
@@ -22,6 +22,7 @@ The portfolio includes:
 - information about my background and interests
 - selected projects
 - experience
+- technical skills
 - contact form and social links
 
 ## Contact
@@ -30,5 +31,5 @@ You can find me here:
 
 - Portfolio: [vasibreban27.github.io](https://vasibreban27.github.io)
 - GitHub: [github.com/vasibreban27](https://github.com/vasibreban27)
-- LinkedIn: [linkedin.com/in/vasile-breban-205b262b6](https://www.linkedin.com/in/vasile-breban-205b262b6/)
+- LinkedIn: [linkedin.com/in/vasile-breban](https://www.linkedin.com/in/vasile-breban/)
 - Email: [vbreban09@gmail.com](mailto:vbreban09@gmail.com)
