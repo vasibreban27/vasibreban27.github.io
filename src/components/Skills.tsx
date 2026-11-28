@@ -2,38 +2,40 @@ import { motion } from "framer-motion";
 
 const skillGroups = [
     {
-        category: "Languages",
-        skills: ["Java", "TypeScript", "JavaScript", "Python", "C/C++", "VHDL", "PHP"],
+        category: "Backend Engineering",
+        skills: ["Java", "Spring Boot", "Spring Security", "Spring Data JPA", "Hibernate", "REST APIs", "JWT", "Laravel", "Node.js", "Express"],
     },
     {
-        category: "Frontend",
-        skills: ["React", "Next.js", "Vue.js", "HTML", "CSS", "Tailwind CSS", "Blade"],
+        category: "Programming Languages",
+        skills: ["Java", "Python", "TypeScript", "JavaScript", "PHP", "C/C++", "VHDL"],
     },
     {
-        category: "Backend",
-        skills: ["Spring Boot", "Node.js", "Express", "Laravel", "REST APIs", "JWT"],
+        category: "Databases & Persistence",
+        skills: ["PostgreSQL", "MySQL", "Flyway", "Relational Database Design"],
     },
     {
-        category: "Databases",
-        skills: ["PostgreSQL", "MySQL"],
+        category: "Frontend Development",
+        skills: ["React", "Vue.js", "Next.js", "HTML", "CSS", "Tailwind CSS", "Blade"],
     },
     {
-        category: "AI & Machine Learning",
-        skills: [
-            "Machine Learning",
-            "Deep Learning",
-            "Computer Vision",
-            "PyTorch",
-            "Scikit-learn",
-            "Pandas",
-            "OpenCV",
-            "Mask R-CNN",
-            "Gemini AI",
-        ],
+        category: "Infrastructure & Distributed Systems",
+        skills: ["Docker", "Docker Compose", "Podman", "Traefik", "Microservices", "Linux / WSL", "GitHub Actions"],
     },
     {
-        category: "Tools & Platforms",
-        skills: ["Git", "GitHub", "Docker", "Postman", "Stripe API", "GitHub Actions", "Jira", "Kanban"],
+        category: "Testing & Software Engineering",
+        skills: ["Unit Testing", "Integration Testing", "JUnit", "Code Reviews", "Git", "GitHub", "Jira", "Kanban"],
+    },
+    {
+        category: "AI & Computer Vision",
+        skills: ["Machine Learning", "Deep Learning", "PyTorch", "Scikit-learn", "OpenCV", "Mask R-CNN", "YOLO", "Gemini AI"],
+    },
+    {
+        category: "Data & Scientific Computing",
+        skills: ["NumPy", "Pandas", "Matplotlib", "Data Analysis"],
+    },
+    {
+        category: "Development Tools",
+        skills: ["Maven", "IntelliJ IDEA", "PyCharm", "Postman", "DBeaver", "Stripe API"],
     },
 ];
 

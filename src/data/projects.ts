@@ -7,65 +7,85 @@ export type Project = {
 
 export const projects: Project[] = [
     {
+        title: "Bayesian Portfolio Optimization",
+        description:
+            "Bachelor's thesis in development exploring adaptive portfolio optimization through Bayesian market risk estimation. The research aims to compare asset allocation strategies under uncertainty through reproducible Python experiments.",
+        tags: ["Python", "NumPy", "Pandas", "Matplotlib", "Bayesian Methods", "Portfolio Optimization"],
+        github: "https://github.com/vasibreban27/bayesian-portofolio",
+    },
+    {
+        title: "Distributed Microservices System",
+        description:
+            "Academic project implementing independently deployable user and device services with dedicated PostgreSQL databases, REST APIs, containerized infrastructure, and centralized routing through Traefik. Explores service boundaries and distributed application architecture.",
+        tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Docker Compose", "Traefik"],
+    },
+    {
         title: "BFMS",
         description:
-            "Billing and financial management platform developed by an eight-person team during my Holisun internship. Built with PHP, Laravel, Blade, and MySQL, it supports multi-company invoicing, payments, role-based access, and PDF/Excel reporting; my work focused on fiscal-data validation, company-scoped security, reporting, and usability.",
-        tags: ["PHP", "Laravel", "Blade", "MySQL", "Tailwind CSS", "Jira & Kanban"],
+            "Billing and financial management platform developed by an eight-person team during my Holisun internship. Contributed to fiscal-data validation, company-scoped authorization, payments, PDF/Excel reporting, and application usability.",
+        tags: ["PHP", "Laravel", "Blade", "MySQL", "Tailwind CSS", "Jira", "Kanban"],
         github: "https://github.com/vasibreban27/BFMS",
+    },
+    {
+        title: "Semantic Parking Detector",
+        description:
+            "Collaborative computer vision project for classifying parking spaces as free or occupied. Combines pretrained YOLO vehicle detection with polygon-based occupancy heuristics, PKLot annotations, and evaluation metrics. Currently in development.",
+        tags: ["Python", "OpenCV", "YOLO", "PyTorch", "NumPy", "pytest", "PKLot"],
+        github: "https://github.com/andrei-mandroc/Semantic-Parking-Detector",
+    },
+    {
+        title: "TACO Trash Instance Segmentation",
+        description:
+            "Computer vision project for detecting and segmenting individual waste objects in real-world images using the TACO dataset. Explores Mask R-CNN training and evaluation for automated waste recognition.",
+        tags: ["Python", "PyTorch", "Mask R-CNN", "Computer Vision", "Deep Learning"],
+        github: "https://github.com/vasibreban27/taco-trash-instance-segmentation",
     },
     {
         title: "ResQ",
         description:
-            "Crisis-Response Web App connecting victims with nearby rescuers when emergency services are unavailable. Features GPS-based mapping and AI-driven medical triage to prioritize requests by urgency and distance.",
-        tags: ["Vue", "Java Spring", "PostgreSQL", "LeafletMap", "Gemini AI"],
+            "Hackathon project exploring crisis response through location-based connections between people requesting assistance and nearby responders. Integrates map visualization and experimental AI-assisted triage to help prioritize requests.",
+        tags: ["Vue.js", "Spring Boot", "PostgreSQL", "Leaflet", "Gemini AI"],
         github: "https://github.com/vasibreban27/PoliHack",
     },
     {
         title: "Instagram Clone",
         description:
-            "Team-built Full Stack Instagram clone built with Spring Boot & React with social features including posts, likes, and user profiles. Integrated Cloudinary for cloud image storage and Neon for a shared serverless PostgreSQL database.",
+            "Collaborative full-stack social media application with posts, likes, and user profiles. Integrates Cloudinary for image storage and Neon for a shared serverless PostgreSQL database.",
         tags: ["React", "Spring Boot", "PostgreSQL", "Neon", "Cloudinary"],
         github: "https://github.com/vasibreban27/Instagram-Clone",
     },
     {
         title: "Sign Detection Image Processing",
         description:
-            "Computer Vision project for detecting signs in images using image-processing techniques. Focuses on preprocessing, feature extraction, and visual detection workflows for identifying sign regions from image input.",
+            "Computer vision project exploring image preprocessing, feature extraction, and detection algorithms to identify traffic sign regions in images.",
         tags: ["C/C++", "OpenCV", "Computer Vision", "Image Processing"],
         github: "https://github.com/vasibreban27/Sign-Detection-Image-Processing",
     },
     {
-        title: "TACO Trash Instance Segmentation",
-        description:
-            "Deep Learning project for instance segmentation of waste objects using the TACO dataset. Trains and evaluates Mask R-CNN models to accurately detect and segment individual trash instances for automated waste recognition.",
-        tags: ["Python", "PyTorch", "Mask R-CNN", "Computer Vision", "Deep Learning"],
-        github: "https://github.com/vasibreban27/taco-trash-instance-segmentation",
-    },
-    {
         title: "Global Life Expectancy ML",
         description:
-            "Machine Learning project analyzing global life expectancy trends through data preprocessing, feature engineering, and predictive modeling. Compares multiple regression models to identify key factors influencing life expectancy.",
+            "Machine learning project analyzing global life expectancy through data preprocessing, feature engineering, and comparative regression modeling to investigate factors associated with life expectancy.",
         tags: ["Python", "Scikit-learn", "Pandas", "Machine Learning", "Data Analysis"],
         github: "https://github.com/vasibreban27/global-life-expectancy-ml",
     },
     {
         title: "CabanaAnuca",
         description:
-            "Full Stack booking platform for a mountain resort. Supports online reservations, Stripe-based payments, automated email confirmations, and an integrated Google Maps view.",
+            "Full-stack booking platform for a mountain resort, supporting online reservations, Stripe payments, automated email confirmations, and Google Maps integration.",
         tags: ["Spring Boot", "MySQL", "JavaScript", "Stripe", "Google Maps"],
         github: "https://github.com/vasibreban27/CabanaAnuca",
     },
     {
         title: "RV-AUTO-SELLER",
         description:
-            "Vehicle listing and sales platform with JWT-based authentication and role-secured access. Includes car listings, user feedback, and in-app meeting scheduling between buyers and sellers.",
+            "Vehicle marketplace featuring JWT-based authentication, role-based access, vehicle listings, user feedback, and meeting scheduling between buyers and sellers.",
         tags: ["Vue.js", "Spring Boot", "PostgreSQL", "JWT"],
         github: "https://github.com/vasibreban27/RV-AUTO-SELLER",
     },
     {
         title: "Smart Traffic Light",
         description:
-            "FPGA-based intelligent traffic control system with hardware-accelerated fuzzy logic decision-making. Dynamically adjusts green light durations based on real-time congestion data.",
+            "FPGA-based traffic control system using hardware-implemented fuzzy logic to adapt green light durations to congestion inputs.",
         tags: ["VHDL", "Zybo Z20", "Vivado", "Fuzzy Logic"],
         github: "https://github.com/vasibreban27/Smart-Traffic-Light",
     },

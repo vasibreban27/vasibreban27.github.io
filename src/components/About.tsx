@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { projects } from "../data/projects";
 
 export default function About() {
     return (
@@ -25,38 +26,30 @@ export default function About() {
                     className="space-y-4 text-gray-400 text-lg leading-relaxed"
                 >
                     <p>
-                        I'm a fourth-year Computer Science student at{" "}
+                        I'm a Software Engineer and fourth-year Computer Science student at the{" "}
                         <span className="text-white font-medium">
-              Technical University of Cluj-Napoca
-            </span>
-                        , with a strong interest in building clean, functional web
-                        applications from front to back.
+                            Technical University of Cluj-Napoca
+                        </span>
+                        , currently working as a Junior Java Developer at{" "}
+                        <span className="text-cyan-400 font-medium">NextTech</span>.
                     </p>
                     <p>
-                        I enjoy working across the full stack — from crafting responsive
-                        interfaces with{" "}
-                        <span className="text-cyan-400">React and Vue</span> to designing
-                        robust backend systems with{" "}
-                        <span className="text-cyan-400">Spring Boot and Node.js</span>.
+                        My primary focus is{" "}
+                        <span className="text-cyan-400">backend engineering, software architecture, and distributed systems</span>.
+                        I work with Java, Spring Boot, PostgreSQL, and Docker, emphasizing
+                        maintainable code, automated testing, and reliable application design.
                     </p>
                     <p>
-                        Beyond web development, I've built projects in{" "}
-                        <span className="text-cyan-400">
-              artificial intelligence, machine learning, and computer vision
-            </span>
-                        , while also working with{" "}
-                        <span className="text-white font-medium">
-              FPGA hardware programming and low-level systems
-            </span>
-                        . These experiences give me a broader perspective across software,
-                        data-driven systems, and hardware.
+                        My background also includes full-stack development with{" "}
+                        <span className="text-cyan-400">React, TypeScript, Laravel, and Node.js</span>,
+                        supported by industry experience and collaborative academic projects.
+                        I've also worked on computer vision, machine learning, and FPGA-based systems.
                     </p>
                     <p>
-                        I'm currently open to{" "}
-                        <span className="text-cyan-400 font-medium">
-              internship and junior opportunities
-            </span>{" "}
-                        where I can keep growing and contribute to real products.
+                        My bachelor's thesis explores{" "}
+                        <span className="text-cyan-400 font-medium">Bayesian portfolio optimization</span>.
+                        I'm also interested in agentic AI, multi-agent development workflows,
+                        and AI-assisted software engineering.
                     </p>
                 </motion.div>
 
@@ -69,8 +62,8 @@ export default function About() {
                     className="grid grid-cols-2 gap-4"
                 >
                     {[
-                        { value: "9+", label: "Projects built" },
-                        { value: "12+", label: "Technologies" },
+                        { value: String(projects.length), label: "Portfolio projects" },
+                        { value: "2", label: "Companies worked with" },
                         { value: "4th", label: "Year @ UTCN" },
                         { value: "48h", label: "Hackathon experience" },
                     ].map((stat) => (
