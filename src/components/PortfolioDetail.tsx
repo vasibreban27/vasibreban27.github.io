@@ -26,6 +26,11 @@ function DetailSection({ id, title, bullets }: { id: string; title: string; bull
 
 export default function PortfolioDetail({ entry, kind }: { entry: PortfolioEntry; kind: PortfolioKind }) {
     const parentLabel = kind === "projects" ? "Projects" : "Experience";
+    const detailSections = entry.detailSections ?? [
+        { id: "contributions", title: "What I worked on", bullets: entry.contributions ?? [] },
+        { id: "implementation", title: "How it was implemented", bullets: entry.approach ?? [] },
+        { id: "results", title: entry.status === "In development" || entry.status === "Current" ? "Progress & results" : "Results & outcomes", bullets: entry.outcomes ?? [] },
+    ];
 
     return (
         <main className="relative isolate min-h-screen overflow-clip px-6 pb-20 pt-27 sm:pt-32">
@@ -61,9 +66,7 @@ export default function PortfolioDetail({ entry, kind }: { entry: PortfolioEntry
                 )}
                 <div className="grid items-start gap-10 lg:grid-cols-[minmax(0,1fr)_16rem]">
                     <div className="min-w-0 space-y-9">
-                        <DetailSection id="contributions" title="What I worked on" bullets={entry.contributions} />
-                        <DetailSection id="implementation" title="How it was implemented" bullets={entry.approach} />
-                        <DetailSection id="results" title={entry.status === "In development" || entry.status === "Current" ? "Progress & results" : "Results & outcomes"} bullets={entry.outcomes} />
+                        {detailSections.map(section => <DetailSection key={section.id} {...section} />)}
                     </div>
                     <aside className="space-y-6 lg:sticky lg:top-24" aria-label="Project or experience information">
                         <section className="rounded-xl border border-slate-800 bg-slate-900/50 p-5">
