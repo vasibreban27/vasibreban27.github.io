@@ -25,9 +25,9 @@ export default function Navbar() {
             }`}
         >
             <div className="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-        <span className="text-cyan-400 font-bold text-xl tracking-tight">
+        <a href="#home" aria-label="Portfolio home" className="text-cyan-400 font-bold text-xl tracking-tight focus-visible:outline-2 focus-visible:outline-cyan-400">
           vb<span className="text-white">.</span>
-        </span>
+        </a>
 
                 <ul className="hidden md:flex gap-8">
                     {navLinks.map((link) => (
