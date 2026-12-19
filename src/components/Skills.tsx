@@ -19,7 +19,7 @@ const skillGroups = [
     },
     {
         category: "Infrastructure & Distributed Systems",
-        skills: ["Docker", "Docker Compose", "Podman", "Traefik", "Microservices", "Linux / WSL", "GitHub Actions"],
+        skills: ["Docker", "Docker Compose", "Podman", "Traefik", "RabbitMQ", "WebSockets", "Microservices", "Azure", "GitLab CI/CD", "Linux / WSL", "GitHub Actions"],
     },
     {
         category: "Testing & Software Engineering",
@@ -28,6 +28,10 @@ const skillGroups = [
     {
         category: "AI & Computer Vision",
         skills: ["Machine Learning", "Deep Learning", "PyTorch", "Scikit-learn", "OpenCV", "Mask R-CNN", "YOLO", "Gemini AI"],
+    },
+    {
+        category: "Agentic AI & Developer Automation",
+        skills: ["Claude Code", "AI Coding Agents", "Agent Orchestration", "Reusable Agent Skills", "AI-Assisted Code Review", "Development Automation"],
     },
     {
         category: "Data & Scientific Computing",
