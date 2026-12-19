@@ -14,10 +14,11 @@ export const projects: Project[] = [
         github: "https://github.com/vasibreban27/bayesian-portofolio",
     },
     {
-        title: "Distributed Microservices System",
+        title: "Volt Energy Management System",
         description:
-            "Academic project implementing independently deployable user and device services with dedicated PostgreSQL databases, REST APIs, containerized infrastructure, and centralized routing through Traefik. Explores service boundaries and distributed application architecture.",
-        tags: ["Java", "Spring Boot", "PostgreSQL", "Docker", "Docker Compose", "Traefik"],
+            "Completed full-stack distributed energy management platform for smart meter administration, hourly consumption monitoring, and real-time overconsumption alerts. Built with Spring Boot microservices, RabbitMQ-based event-driven messaging, load-balanced monitoring replicas, WebSocket notifications, secure authentication, and a React dashboard. Containerized with Docker and Traefik, with CI/CD and a successful Microsoft Azure deployment.",
+        tags: ["Java", "Spring Boot", "Spring Security", "PostgreSQL", "RabbitMQ", "React", "TypeScript", "Docker", "Traefik", "WebSockets", "Azure", "GitLab CI/CD"],
+        github: "https://github.com/vasibreban27/volt-energy-management-system",
     },
     {
         title: "BFMS",
