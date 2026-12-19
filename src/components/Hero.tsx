@@ -1,17 +1,15 @@
 import { motion, useReducedMotion } from "framer-motion";
 import type { ReactNode } from "react";
 
-type NodeIcon = "browser" | "gateway" | "service" | "database" | "queue" | "agent" | "skills";
+type NodeIcon = "browser" | "service" | "agent" | "brain" | "code";
 
 function DiagramIcon({ type }: { type: NodeIcon }) {
     const paths: Record<NodeIcon, ReactNode> = {
-        browser: <><rect x="2.5" y="4" width="19" height="16" rx="2" /><path d="M3 9h18M6 6.5h.01M9 6.5h.01" /></>,
-        gateway: <><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4" /><rect x="2" y="3" width="20" height="18" rx="3" /></>,
+        browser: <><rect x="2.5" y="4" width="19" height="16" rx="2" /><path d="M3 9h18M6 6.5h.01M9 6.5h.01M8 13l-2 2 2 2m8-4 2 2-2 2" /></>,
         service: <><rect x="3" y="3" width="18" height="7" rx="2" /><rect x="3" y="14" width="18" height="7" rx="2" /><path d="M7 6.5h.01M7 17.5h.01M11 6.5h7M11 17.5h7" /></>,
-        database: <><ellipse cx="12" cy="5" rx="8" ry="3" /><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" /></>,
-        queue: <><rect x="2.5" y="5" width="5" height="14" rx="1" /><rect x="9.5" y="5" width="5" height="14" rx="1" /><rect x="16.5" y="5" width="5" height="14" rx="1" /></>,
         agent: <><rect x="4" y="7" width="16" height="13" rx="3" /><path d="M12 3v4M2 12h2M20 12h2M8 12h.01M16 12h.01M9 16h6" /></>,
-        skills: <><rect x="4" y="3" width="16" height="18" rx="2" /><path d="m8 9 2 2 5-5M8 15h8M8 18h5" /></>,
+        brain: <><path d="M12 6v12M8 7l4 5 5-6M7 17l5-5 5 6" /><circle cx="7" cy="5" r="2.5" /><circle cx="18" cy="5" r="2.5" /><circle cx="6" cy="19" r="2.5" /><circle cx="18" cy="19" r="2.5" /><circle cx="12" cy="12" r="2" fill="#172c40" /></>,
+        code: <><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16" /></>,
     };
 
     return (
@@ -21,60 +19,56 @@ function DiagramIcon({ type }: { type: NodeIcon }) {
     );
 }
 
-type ArchitectureNodeProps = {
+type InterestNodeProps = {
     x: number;
     y: number;
     width: number;
     title: string;
-    subtitle: string;
+    details: [string, string];
     icon: NodeIcon;
     accent?: boolean;
 };
 
-function ArchitectureNode({ x, y, width, title, subtitle, icon, accent = false }: ArchitectureNodeProps) {
+function InterestNode({ x, y, width, title, details, icon, accent = false }: InterestNodeProps) {
     return (
         <g transform={`translate(${x} ${y})`}>
-            <rect width={width} height="62" rx="11" fill={accent ? "#102a37" : "#101a2b"} stroke={accent ? "#22d3ee" : "#34465d"} strokeOpacity={accent ? 0.8 : 0.9} />
-            <rect x="12" y="15" width="32" height="32" rx="7" fill={accent ? "#164454" : "#172c40"} />
-            <g transform="translate(16 19)" color="#67e8f9">
+            <rect width={width} height="82" rx="12" fill={accent ? "#102a37" : "#101a2b"} stroke={accent ? "#22d3ee" : "#34465d"} strokeOpacity={0.9} />
+            <rect x="12" y="16" width="32" height="32" rx="7" fill={accent ? "#164454" : "#172c40"} />
+            <g transform="translate(16 20)" color="#67e8f9">
                 <DiagramIcon type={icon} />
             </g>
-            <text x="54" y="26" fill="#ecf4fd" fontSize="13.5" fontWeight="600">{title}</text>
-            <text x="54" y="43" fill="#9caec6" fontSize="10.5" fontFamily="ui-monospace, monospace">{subtitle}</text>
+            <text x="54" y="29" fill="#ecf4fd" fontSize="14.5" fontWeight="600">{title}</text>
+            <text x="54" y="47" fill="#a8bbd1" fontSize="10.5" fontFamily="ui-monospace, monospace">{details[0]}</text>
+            <text x="54" y="63" fill="#a8bbd1" fontSize="10.5" fontFamily="ui-monospace, monospace">{details[1]}</text>
         </g>
     );
 }
 
-const flows = [
-    { points: [[240, 100], [240, 125]], duration: 1.65, delay: 0 },
-    { points: [[240, 187], [240, 201], [130, 201], [130, 217]], duration: 2.6, delay: 0.3 },
-    { points: [[240, 187], [240, 201], [350, 201], [350, 217]], duration: 2.6, delay: 1.2 },
-    { points: [[130, 279], [130, 301]], duration: 1.6, delay: 0.8 },
-    { points: [[350, 279], [350, 301]], duration: 1.7, delay: 1.1 },
+// The connections describe complementary areas of expertise, not a deployed system.
+const connections = [
+    { d: "M124 112 V135 H201 V157", duration: 3.2, delay: 0.1 },
+    { d: "M356 112 V135 H279 V157", duration: 3.4, delay: 1.1 },
+    { d: "M201 239 V261 H124 V284", duration: 3.3, delay: 0.7 },
+    { d: "M279 239 V261 H356 V284", duration: 3.5, delay: 1.7 },
+    { d: "M228 71 H252", duration: 2.1, delay: 0.5 },
+    { d: "M252 325 H228", duration: 2.3, delay: 1.3 },
 ];
 
-function DataFlow({ points, duration, delay, reduced }: { points: number[][]; duration: number; delay: number; reduced: boolean }) {
-    const xs = points.map(([x]) => x);
-    const ys = points.map(([, y]) => y);
-    const d = points.map(([x, y], i) => `${i === 0 ? "M" : "L"} ${x} ${y}`).join(" ");
-
+function InterestConnection({ d, duration, delay, reduced }: { d: string; duration: number; delay: number; reduced: boolean }) {
     return (
         <g>
-            <path d={d} stroke="#52758a" strokeOpacity=".64" strokeWidth="1.4" fill="none" strokeLinejoin="round" />
+            <path d={d} stroke="#52758a" strokeOpacity=".78" strokeWidth="1.4" fill="none" strokeLinejoin="round" />
             {!reduced && (
-                <motion.circle
-                    r="3"
-                    fill="#67e8f9"
-                    initial={{ cx: xs[0], cy: ys[0], opacity: 0 }}
-                    animate={{ cx: xs, cy: ys, opacity: [0, 1, 1, 0] }}
-                    transition={{ duration, delay, ease: "linear", repeat: Infinity, repeatDelay: 0.65 }}
-                />
+                <circle r="2.7" fill="#67e8f9" opacity="0">
+                    <animateMotion path={d} dur={`${duration}s`} begin={`${delay}s`} repeatCount="indefinite" />
+                    <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.18;0.82;1" dur={`${duration}s`} begin={`${delay}s`} repeatCount="indefinite" />
+                </circle>
             )}
         </g>
     );
 }
 
-function ArchitectureIllustration({ reduced }: { reduced: boolean }) {
+function EngineeringInterests({ reduced }: { reduced: boolean }) {
     return (
         <motion.figure
             initial={reduced ? false : { opacity: 0, x: 16 }}
@@ -84,48 +78,37 @@ function ArchitectureIllustration({ reduced }: { reduced: boolean }) {
         >
             <div aria-hidden="true" className="absolute -inset-8 rounded-[50%] bg-cyan-400/10 blur-[80px] pointer-events-none" />
             <div className="relative overflow-hidden rounded-2xl border border-slate-700/70 bg-slate-950/85 shadow-2xl shadow-cyan-950/30">
-                <div className="flex items-center justify-between gap-3 border-b border-slate-800 px-5 py-3.5">
-                    <div className="flex items-center gap-2.5">
-                        <span className="h-2 w-2 rounded-full bg-cyan-400 shadow-[0_0_12px_rgba(34,211,238,.5)]" />
-                        <span className="text-xs font-mono tracking-wide text-slate-300">Distributed systems</span>
-                    </div>
-                    <span className="text-[10px] font-mono uppercase tracking-[0.12em] text-slate-500">Architecture</span>
+                <div className="flex items-center gap-2.5 border-b border-slate-800 px-5 py-3.5">
+                    <span className="h-2 w-2 rounded-full bg-cyan-400 shadow-[0_0_12px_rgba(34,211,238,.5)]" />
+                    <span className="text-xs font-mono tracking-wide text-slate-300">Engineering interests</span>
                 </div>
                 <svg
-                    viewBox="0 0 480 455"
+                    viewBox="0 0 480 396"
                     className="block h-auto w-full"
                     role="img"
-                    aria-labelledby="hero-architecture-title hero-architecture-description"
+                    aria-labelledby="hero-interests-title hero-interests-description"
                 >
-                    <title id="hero-architecture-title">Distributed systems and agentic engineering</title>
-                    <desc id="hero-architecture-description">Conceptual frontend and gateway connected to backend services, monitoring, PostgreSQL and RabbitMQ, with a separate AI-assisted development workflow using Claude Code, agents and reusable skills.</desc>
+                    <title id="hero-interests-title">Connected engineering interests</title>
+                    <desc id="hero-interests-description">Software engineering connects four complementary areas of interest: backend engineering with Java, Spring Boot, APIs and microservices; frontend development with Angular, React and TypeScript; agentic AI with Claude Code, agents, orchestration and reusable skills; and AI and machine learning with Python, PyTorch and computer vision. Frontend and backend are connected, as are agentic AI and machine learning.</desc>
                     <defs>
                         <pattern id="hero-diagram-dots" width="20" height="20" patternUnits="userSpaceOnUse">
                             <circle cx="1" cy="1" r=".7" fill="#52667c" opacity=".22" />
                         </pattern>
+                        <radialGradient id="hero-interest-glow">
+                            <stop stopColor="#0891b2" stopOpacity=".14" />
+                            <stop offset="1" stopColor="#0891b2" stopOpacity="0" />
+                        </radialGradient>
                     </defs>
-                    <rect width="480" height="455" fill="url(#hero-diagram-dots)" />
-                    {flows.map((flow, i) => <DataFlow key={i} {...flow} reduced={reduced} />)}
-                    <ArchitectureNode x={145} y={38} width={190} title="Frontend" subtitle="Angular / React" icon="browser" />
-                    <ArchitectureNode x={145} y={125} width={190} title="API Gateway" subtitle="REST / Routing" icon="gateway" accent />
-                    <ArchitectureNode x={35} y={217} width={190} title="Backend services" subtitle="Java / Spring Boot" icon="service" />
-                    <ArchitectureNode x={255} y={217} width={190} title="Monitoring" subtitle="WebSockets" icon="service" />
-                    <ArchitectureNode x={35} y={301} width={190} title="Data persistence" subtitle="PostgreSQL" icon="database" />
-                    <ArchitectureNode x={255} y={301} width={190} title="Event messaging" subtitle="RabbitMQ" icon="queue" />
-
-                    <path d="M36 383H444" stroke="#334155" strokeDasharray="3 5" />
-                    <text x="35" y="402" fill="#9caec6" fontSize="10.5" fontFamily="ui-monospace, monospace" letterSpacing=".8">AI-ASSISTED DEVELOPMENT</text>
-                    <rect x="35" y="413" width="410" height="30" rx="7" fill="#112735" stroke="#285266" />
-                    <g transform="translate(47 419) scale(.72)" color="#67e8f9"><DiagramIcon type="agent" /></g>
-                    <text x="68" y="432" fill="#d9f7fc" fontSize="11.5" fontWeight="600">Claude Code</text>
-                    <path d="M145 428h25m-5-4 5 4-5 4" stroke="#64a5b6" fill="none" strokeWidth="1.2" strokeLinecap="round" />
-                    <text x="181" y="432" fill="#d9f7fc" fontSize="11.5" fontWeight="600">Orchestrate agents</text>
-                    <path d="M292 428h25m-5-4 5 4-5 4" stroke="#64a5b6" fill="none" strokeWidth="1.2" strokeLinecap="round" />
-                    <g transform="translate(327 419) scale(.72)" color="#67e8f9"><DiagramIcon type="skills" /></g>
-                    <text x="349" y="432" fill="#d9f7fc" fontSize="11.5" fontWeight="600">Agent skills</text>
+                    <rect width="480" height="396" fill="url(#hero-diagram-dots)" />
+                    <ellipse cx="240" cy="198" rx="180" ry="130" fill="url(#hero-interest-glow)" />
+                    {connections.map((connection) => <InterestConnection key={connection.d} {...connection} reduced={reduced} />)}
+                    <InterestNode x={20} y={30} width={208} title="Backend" details={["Java · Spring Boot", "APIs · Microservices"]} icon="service" />
+                    <InterestNode x={252} y={30} width={208} title="Frontend" details={["Angular · React", "TypeScript · UI"]} icon="browser" />
+                    <InterestNode x={120} y={157} width={240} title="Software Engineering" details={["Design · Build", "Architect · Automate"]} icon="code" accent />
+                    <InterestNode x={20} y={284} width={208} title="Agentic AI" details={["Claude Code · Agents", "Orchestration · Skills"]} icon="agent" />
+                    <InterestNode x={252} y={284} width={208} title="AI / ML" details={["Python · PyTorch", "ML · Computer Vision"]} icon="brain" />
                 </svg>
             </div>
-            <figcaption className="mt-3 text-center text-xs text-slate-500">Conceptual architecture · engineering focus</figcaption>
         </motion.figure>
     );
 }
@@ -191,7 +174,7 @@ export default function Hero() {
                         </div>
                     </motion.div>
                 </div>
-                <ArchitectureIllustration reduced={reduced} />
+                <EngineeringInterests reduced={reduced} />
             </div>
             <a href="#about" aria-label="Scroll to About Me" className="absolute bottom-7 left-1/2 hidden -translate-x-1/2 items-center gap-2 rounded-md p-2 font-mono text-xs text-slate-500 transition-colors hover:text-cyan-300 focus-visible:outline-2 focus-visible:outline-cyan-400 lg:flex">
                 Scroll to explore
