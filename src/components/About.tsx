@@ -30,7 +30,7 @@ export default function About() {
                         <span className="text-white font-medium">
                             Technical University of Cluj-Napoca
                         </span>
-                        , currently working as a Junior Java Developer at{" "}
+                        , currently working as a Junior Backend Developer at{" "}
                         <span className="text-cyan-400 font-medium">NextTech</span>.
                     </p>
                     <p>
