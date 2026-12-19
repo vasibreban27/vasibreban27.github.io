@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 
 const experiences = [
     {
-        role: "Junior Java Developer",
+        role: "Junior Backend Developer",
         company: "NextTech",
         period: "November 2026 – Present",
         points: [
@@ -10,8 +10,9 @@ const experiences = [
             "Implement data persistence, validation, and relational database changes using Spring Data JPA, PostgreSQL, and Flyway.",
             "Write and maintain automated tests for business rules and API behavior, with a focus on reliability and regression prevention.",
             "Collaborate through feature branches, pull requests, code reviews, and iterative development in a team environment.",
+            "Use AI-assisted development workflows with Claude Code, reusable agent skills, and coordinated coding agents to support implementation, debugging, and code review.",
         ],
-        tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Flyway", "Docker", "Git"]
+        tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Flyway", "Docker", "Claude Code", "AI Agents", "Agent Orchestration", "Git"]
     },
     {
         role: "Java Development Intern",
