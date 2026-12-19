@@ -15,7 +15,7 @@ const skillGroups = [
     },
     {
         category: "Frontend Development",
-        skills: ["React", "Vue.js", "Next.js", "HTML", "CSS", "Tailwind CSS", "Blade"],
+        skills: ["Angular", "React", "Vue.js", "Next.js", "HTML", "CSS", "Tailwind CSS", "Blade"],
     },
     {
         category: "Infrastructure & Distributed Systems",
