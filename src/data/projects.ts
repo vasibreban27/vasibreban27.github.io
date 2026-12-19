@@ -1,5 +1,11 @@
 export type PortfolioKind = "projects" | "experience";
 
+export type PortfolioDetailSection = {
+    id: string;
+    title: string;
+    bullets: string[];
+};
+
 export type PortfolioEntry = {
     slug: string;
     title: string;
@@ -7,9 +13,6 @@ export type PortfolioEntry = {
     status?: string;
     summary: string;
     overview: string;
-    contributions: string[];
-    approach: string[];
-    outcomes: string[];
     tags: string[];
     company?: string;
     period?: string;
@@ -17,7 +20,10 @@ export type PortfolioEntry = {
     metrics?: { value: string; label: string }[];
     links?: { label: string; href: string }[];
     related?: { kind: PortfolioKind; slug: string; label: string };
-};
+} & (
+    | { detailSections: PortfolioDetailSection[]; contributions?: never; approach?: never; outcomes?: never }
+    | { detailSections?: never; contributions: string[]; approach: string[]; outcomes: string[] }
+);
 
 export const projects: PortfolioEntry[] = [
     {
