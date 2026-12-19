@@ -7,12 +7,13 @@ const experiences = [
         period: "November 2026 – Present",
         points: [
             "Develop backend functionality using Java and Spring Boot, translating business requirements into REST APIs and maintainable service-layer logic.",
+            "Contribute to frontend development with Angular and TypeScript, integrating user interfaces with backend REST APIs.",
             "Implement data persistence, validation, and relational database changes using Spring Data JPA, PostgreSQL, and Flyway.",
             "Write and maintain automated tests for business rules and API behavior, with a focus on reliability and regression prevention.",
             "Collaborate through feature branches, pull requests, code reviews, and iterative development in a team environment.",
             "Use AI-assisted development workflows with Claude Code, reusable agent skills, and coordinated coding agents to support implementation, debugging, and code review.",
         ],
-        tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Flyway", "Docker", "Claude Code", "AI Agents", "Agent Orchestration", "Git"]
+        tags: ["Java", "Spring Boot", "Spring Data JPA", "PostgreSQL", "Flyway", "Docker", "Angular", "TypeScript", "Claude Code", "AI Agents", "Agent Orchestration", "Git"]
     },
     {
         role: "Java Development Intern",
