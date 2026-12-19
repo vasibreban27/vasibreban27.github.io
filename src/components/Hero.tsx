@@ -34,7 +34,7 @@ export default function Hero() {
                 {...fadeUp(0.4)}
                 className="text-gray-400 max-w-2xl text-lg leading-relaxed mb-12"
             >
-                Junior Java Developer at{" "}
+                Junior Backend Developer at{" "}
                 <span className="text-cyan-400 font-medium">NextTech</span>{" "}
                 and fourth-year Computer Science student at{" "}
                 <span className="text-white font-medium">UTCN Cluj-Napoca</span>.
